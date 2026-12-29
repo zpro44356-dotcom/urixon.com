@@ -1,3 +1,6 @@
+import logo from "./logo.png";
+
+
 const columns = [
   {
     title: "Studio",
@@ -34,7 +37,11 @@ export function Footer() {
         <div className="grid gap-12 md:grid-cols-[1.4fr_repeat(3,0.8fr)]">
           <div>
             <span className="font-display text-sm font-medium tracking-[0.35em]">
-              URIXON
+              <img
+                src={logo}
+                alt="URIXON Logo"
+                className="h-10 w-auto object-contain"
+              />
             </span>
 
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
@@ -42,10 +49,10 @@ export function Footer() {
             </p>
 
             <a
-              href="mailto:info@urixon.com"
+              href="urixonstudio@gmail.com"
               className="mt-5 inline-block text-sm text-foreground underline-offset-4 hover:underline"
             >
-              info@urixon.com
+              urixonstudio@gmail.com
             </a>
           </div>
 

@@ -1,3 +1,5 @@
+import logo from "./logo.png";
+
 import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
@@ -70,7 +72,11 @@ export function Nav() {
       >
         <a href="#top" className="mr-auto flex items-center gap-2 px-2">
           <span className="font-display text-sm font-semibold tracking-[0.18em] text-foreground">
-            URI<span className="text-muted-foreground">XON</span>
+            <img
+              src={logo}
+              alt="URIXON Logo"
+              className="h-10 w-auto object-contain"
+            />  
           </span>
         </a>
 

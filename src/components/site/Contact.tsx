@@ -145,7 +145,7 @@ export function Contact() {
 
           <div className="mt-12 grid border-y border-border sm:grid-cols-2">
             <a
-              href="mailto:info@urixon.com"
+              href="mailto:urixonstudio@gmail.com"
               className="group flex min-w-0 items-center gap-4 py-5 transition-colors hover:text-muted-foreground sm:border-r sm:border-border sm:pr-8"
             >
               <Mail className="size-4 shrink-0" />
@@ -156,7 +156,7 @@ export function Contact() {
                 </span>
 
                 <span className="mt-1 block truncate text-sm sm:text-base">
-                  info@urixon.com
+                  urixonstudio@gmail.com
                 </span>
               </span>
 
